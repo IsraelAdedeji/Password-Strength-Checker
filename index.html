@@ -10,22 +10,26 @@
 
 <body>
     <div class="main">
-        <h1>Password Strength Checker</h1>
+        <div class="heading">
+            <h1>Password Strength Checker</h1>
+        </div>
         <div class="container">
-            <label for="password">Enter a Password</label>
+            <!-- <label for="password">Enter a Password</label> -->
+            <br>
             <input type="password" id="password" placeholder="Enter a Password">
             <div class="strength_meter"></div>
             <p id="strength"></p>
+
+            <p>A good password should contain:</p>
             <ul class="checklist">
-                <li class="factor">Has at least 8 characters</li>
-                <li class="factor">Has at least one lower case character</li>
-                <li class="factor">Has at least one uppercase character</li>
-                <li class="factor">Contains at least one symbol</li>
-                <li class="factor">Contains at least one number</li>
+                <li class="factor">At least 8 characters</li>
+                <li class="factor">At least one lower case character</li>
+                <li class="factor">At least one uppercase character</li>
+                <li class="factor">At least one symbol</li>
+                <li class="factor">At least one number</li>
             </ul>
         </div>
     </div>
-
 
     <script src="script.js"></script>
 </body>
