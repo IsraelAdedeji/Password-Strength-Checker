@@ -1,32 +1,32 @@
 body {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    background-color: rgb(161, 150, 150);
+    background-color: rgb(0, 0, 0);
 }
 
 .main {
-    border: 5px solid blue;
+    border: 5px solid peachpuff;
     justify-items: center;
     padding: 30px;
     border-radius: 50px;
     display: block;
     justify-self: center;
-    /* background-color: purple; */
+    background-color: rgb(119, 10, 119);
 }
 
 .heading {
-    border: 2px solid;
+    border: 5px solid rgb(255, 255, 255);
     border-radius: 30px;
     margin-bottom: 30px;
     padding: 0px 10px;
-    background: linear-gradient(90deg, green, blue);
+    background-color: peachpuff;
     text-shadow: 2px 2px white;
 }
 
 .container {
-    border: 7px solid blue;
+    border: 7px solid peachpuff;
     border-radius: 20px;
     padding: 15px;
-    background-color: white;
+    background-color: rgb(199, 189, 189);
 }
 
 #password {
@@ -34,6 +34,7 @@ body {
     height: 40px;
     border-radius: 10px;
     font-size: 20px;
+    border: 4PX solid peachpuff;
 }
 
 p {
@@ -43,4 +44,58 @@ p {
 .checklist {
     list-style: none;
     font-size: 17px;
+    padding: 0px;
+}
+
+.strength_meter {
+    margin-top: 15px;
+    height: 10px;
+    border-radius: 20px;
+    background-color: white;
+    overflow: hidden;
+}
+
+.strength_meter_count {
+    height: 10px;
+    width: 0%;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+    background-color: red;
+}
+
+#strength {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.factor {
+    color: grey;
+}
+
+.factor::before {
+    content: "❌ ";
+}
+
+.factor.true {
+    color: green;
+}
+
+.factor.true::before {
+    content: "✔ ";
+}
+
+.weak {
+    background-color: red;
+}
+
+.fair {
+    background-color: orange;
+}
+
+.good {
+    background-color: yellowgreen;
+}
+
+.strong {
+    background-color: green;
 }
