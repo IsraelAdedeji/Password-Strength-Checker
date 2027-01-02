@@ -51,7 +51,6 @@ p {
     margin-top: 15px;
     height: 10px;
     border-radius: 20px;
-    background-color: white;
     overflow: hidden;
 }
 
@@ -98,4 +97,15 @@ p {
 
 .strong {
     background-color: green;
+}
+
+button {
+    height: 30px;
+    font-family: inherit;
+    border: 4PX solid peachpuff;
+    border-radius: 10px;
+    background-color: palevioletred;
+    color: aliceblue;
+    font-weight: bold;
+    cursor: pointer;
 }
