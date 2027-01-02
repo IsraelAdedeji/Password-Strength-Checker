@@ -1,8 +1,10 @@
 let passwordInput = document.getElementById("password");
-passwordInput.addEventListener("input", handleInput);
+let factors = document.querySelectorAll(".factor");
 
 function handleInput() {
-    console.log(validateFactor(passwordInput.value));
+    const value = passwordInput.value;
+    const result = validateFactor(value);
+    factors.forEach((factor, index) => {factor.classList.toggle("true", result[index]); })
 }
 
 function validateFactor(password) {
@@ -12,5 +14,7 @@ function validateFactor(password) {
     number = /[0-9]/.test(password);
     symbol = /[^A-Za-z0-9]/.test(password);
 
-    return [passwordLength, lowercase, uppercase, number, symbol];
+    return [passwordLength, lowercase, uppercase, symbol, number];
 }
+
+passwordInput.addEventListener("input", handleInput);
